@@ -1,0 +1,146 @@
+/* FibraTrace workspace readability pass — shared by authenticated and demo workspaces.
+   Keep the existing visual language; raise dense operational copy to comfortable sizes
+   and strengthen contrast without inflating headings or breaking table layouts. */
+.ft-app-shell,.demo-shell{font-family:var(--ft-font-body),Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.ft-app-shell{color:var(--ft-text-primary)}
+.ft-app-shell .ft-page-content,.demo-content{font-size:14px;line-height:1.55}
+.ft-app-shell .ft-overline,.ft-app-shell .ft-nav-group-label,.ft-app-shell .ft-core-eyebrow,.ft-app-shell .ft-reports-kicker{font-size:11.5px;color:var(--c-subtle);letter-spacing:.09em}
+.ft-app-shell .ft-workspace-context strong{font-size:13px}
+.ft-app-shell .ft-role-label{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-nav-link{font-size:13px;font-weight:600;color:var(--c-700)}
+.ft-app-shell .ft-brand-copy small{font-size:11px;color:var(--c-subtle)}
+.ft-app-shell .ft-topbar-workspace span,.ft-app-shell .ft-topbar-right{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-topbar-workspace strong{font-size:13px}
+.ft-app-shell .ft-app-footer{font-size:12px;color:var(--c-muted)}
+
+/* Shared enterprise record and overview screens */
+.ft-app-shell .ft-core-heading p,.ft-app-shell .ft-overview-heading p{font-size:14px;color:var(--c-muted)}
+.ft-app-shell .ft-core-summary small,.ft-app-shell .ft-overview-metric-copy small{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-core-summary article>div>span,.ft-app-shell .ft-overview-footnote{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-core-table th{font-size:11.5px;color:var(--c-700);letter-spacing:.055em}
+.ft-app-shell .ft-core-table td{font-size:12px;color:var(--c-700)}
+.ft-app-shell .ft-core-primary-cell strong{font-size:12px;color:var(--c-900)}
+.ft-app-shell .ft-core-primary-cell small,.ft-app-shell .ft-core-subline{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-core-id,.ft-app-shell .ft-core-date,.ft-app-shell .ft-core-country{font-size:11.5px;color:var(--c-700)}
+.ft-app-shell .ft-core-status{font-size:12px;min-height:25px}
+.ft-app-shell .ft-core-row-action{font-size:12px}
+.ft-app-shell .ft-overview-panel-description{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-overview-steps strong,.ft-app-shell .ft-overview-activity-list strong{font-size:12px}
+.ft-app-shell .ft-overview-steps small,.ft-app-shell .ft-overview-activity-list small,.ft-app-shell .ft-overview-activity-list time{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-overview-empty p,.ft-app-shell .ft-overview-empty a{font-size:12px}
+
+/* Phase 11 analytics — readable labels, controls, chart legends and data tables */
+.ft-app-shell .ft-reports{font-size:14px}
+.ft-app-shell .ft-reports-heading p{font-size:14px;color:var(--c-muted)}
+.ft-app-shell .ft-reports-controls label span{font-size:11.5px;color:var(--c-muted)}
+.ft-app-shell .ft-reports-controls select,.ft-app-shell .ft-report-search input{font-size:13px;color:var(--c-900)}
+.ft-app-shell .ft-reports-export{font-size:13px}
+.ft-app-shell .ft-reports-source{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-report-kpi small{font-size:12px;color:var(--c-700)}
+.ft-app-shell .ft-report-kpi p{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-report-panel-head>div>span{font-size:11.5px;color:var(--c-muted)}
+.ft-app-shell .ft-report-panel-head h2{font-size:16px}
+.ft-app-shell .ft-report-panel-head p{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-report-period{font-size:11.5px;color:var(--c-700)}
+.ft-app-shell .ft-trend-legend span{font-size:12px;color:var(--c-700)}
+.ft-app-shell .ft-trend-column>span{font-size:11.5px;color:var(--c-700)}
+.ft-app-shell .ft-report-chart-foot{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-coverage-score span{font-size:12px;color:var(--c-700)}
+.ft-app-shell .ft-coverage-breakdown div{font-size:12px}
+.ft-app-shell .ft-report-caveat{font-size:12px;color:var(--c-warn)}
+.ft-app-shell .ft-report-tabs button{font-size:12px}
+.ft-app-shell .ft-report-table th{font-size:11.5px;color:var(--c-700);letter-spacing:.055em}
+.ft-app-shell .ft-report-table td{font-size:12px;color:var(--c-700)}
+.ft-app-shell .ft-report-table td b{font-size:12px;color:var(--c-900)}
+.ft-app-shell .ft-report-table td small{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-report-status,.ft-app-shell .ft-report-good,.ft-app-shell .ft-report-gap{font-size:12px}
+.ft-app-shell .ft-report-table-foot{font-size:12px;color:var(--c-muted)}
+.ft-app-shell .ft-report-distribution-row>div:first-child{font-size:12px;color:var(--c-700)}
+.ft-app-shell .ft-report-distribution-row b small{font-size:12px}
+.ft-app-shell .ft-report-note b{font-size:12px}
+.ft-app-shell .ft-report-note p,.ft-app-shell .ft-report-definitions p{font-size:12px;line-height:1.6;color:var(--c-700)}
+.ft-app-shell .ft-report-definitions b{font-size:12px}
+
+/* Public demo workspace mirrors the same type scale and contrast. */
+.demo-shell{color:var(--c-900)}
+.demo-workspace>span,.demo-nav-group>label,.demo-eyebrow{font-size:11.5px;color:var(--c-muted)}
+.demo-workspace strong{font-size:13px}
+.demo-workspace small{font-size:12px;color:var(--c-muted)}
+.demo-nav-group button{font-size:13px;color:var(--c-700)}
+.demo-nav-group button em{font-size:11.5px}
+.demo-help b,.demo-user b{font-size:12px}
+.demo-help small,.demo-user small{font-size:12px;color:var(--c-muted)}
+.demo-top-left{font-size:12px}
+.demo-top-left strong{font-size:13px}
+.demo-secure{font-size:11.5px;color:var(--c-700)}
+.demo-banner{font-size:12px;color:var(--c-700)}
+.demo-banner strong{font-size:11.5px}
+.demo-page-heading p{font-size:14px;color:var(--c-muted)}
+.demo-btn{font-size:12px}
+@media(max-width:700px){
+ .ft-app-shell .ft-core-table th,.ft-app-shell .ft-report-table th{font-size:11.5px}
+ .ft-app-shell .ft-core-table td,.ft-app-shell .ft-report-table td{font-size:12px}
+ .ft-app-shell .ft-reports-heading p,.ft-app-shell .ft-core-heading p,.demo-page-heading p{font-size:13px}
+ .demo-banner{font-size:12px}
+}
+
+/* Demo content density correction: table rows and supporting labels were previously
+   rendered at 7–10px. Bring them to a legible 11–13px while preserving compact layout. */
+.demo-metric-top{font-size:12px;color:var(--c-700)}
+.demo-metric-bottom small{font-size:12px;color:var(--c-muted)}
+.demo-trend{font-size:12px}
+.demo-card-head h2{font-size:15px}
+.demo-card-head p{font-size:12px;color:var(--c-muted)}
+.demo-link{font-size:12px}
+.demo-search input,.demo-filter{font-size:12px}
+.demo-table th,.demo-record-header{font-size:11.5px;color:var(--c-700);letter-spacing:.045em}
+.demo-table td,.demo-record-row{font-size:12px;color:var(--c-700)}
+.demo-table td:first-child b,.demo-record-name b{font-size:12px;color:var(--c-900)}
+.demo-table td:first-child small,.demo-record-name small,.demo-record-material small,.demo-record-contact small{font-size:12px;color:var(--c-muted)}
+.demo-readiness-score small{font-size:12px;color:var(--c-muted)}
+.demo-progress>div:first-child{font-size:12px;color:var(--c-700)}
+.demo-request-main b{font-size:12px;color:var(--c-900)}
+.demo-request-main small,.demo-request-end small{font-size:12px;color:var(--c-muted)}
+.demo-section-summary span{font-size:12px;color:var(--c-muted)}
+.demo-section-summary p{font-size:12px;color:var(--c-muted)}
+.demo-record-material,.demo-record-contact,.demo-record-count,.demo-record-date,.demo-record-country{font-size:12px;color:var(--c-700)}
+.demo-record-detail small{font-size:11.5px;color:var(--c-muted)}
+.demo-record-detail b{font-size:12px;color:var(--c-900)}
+.demo-record-detail span{font-size:12px;color:var(--c-700)}
+.demo-readonly-note,.demo-record-validity{font-size:12px;color:var(--c-700)}
+.demo-record-validity b{font-size:12px}
+.demo-record-validity small{font-size:11.5px;color:var(--c-muted)}
+.demo-material-context strong{font-size:12px}
+.demo-material-context p,.demo-evidence-callout small{font-size:12px;color:var(--c-muted)}
+.demo-evidence-callout b,.demo-evidence-steps b,.demo-evidence-alert b{font-size:12px}
+.demo-evidence-steps small,.demo-evidence-alert span{font-size:12px;color:var(--c-muted)}
+.demo-request-flow{font-size:12px;color:var(--c-700)}
+.demo-request-filters button{font-size:12px}
+.trace-product-picker span,.trace-product-identity small,.trace-product-stat small,.trace-product-readiness small{font-size:11.5px;color:var(--c-muted)}
+.trace-product-identity>span,.trace-product-readiness span{font-size:12px;color:var(--c-muted)}
+.trace-composition-legend{font-size:12px}
+.trace-composition-legend>div,.trace-composition-legend b{font-size:12px;color:var(--c-700)}
+.trace-alignment-score span{font-size:12px;color:var(--c-muted)}
+.trace-alignment-card li,.trace-alignment-card li b{font-size:12px;color:var(--c-700)}
+.trace-alignment-card>p{font-size:11.5px;color:var(--c-muted)}
+.trace-evidence-preview b{font-size:12px;color:var(--c-900)}
+.trace-evidence-preview small{font-size:11.5px;color:var(--c-muted)}
+.trace-passport-action{font-size:12px}
+.trace-network-legend span,.trace-graph-label{font-size:11.5px;color:var(--c-muted)}
+.trace-graph-node b{font-size:12px;color:var(--c-900)}
+.trace-graph-node small,.trace-graph-foot{font-size:11.5px;color:var(--c-muted)}
+.trace-inspector-kind{font-size:11.5px}
+.trace-inspector-body>p,.trace-inspector-body>div small{font-size:11.5px;color:var(--c-muted)}
+.trace-inspector-body>div b{font-size:12px;color:var(--c-800)}
+.trace-history small{font-size:11.5px;color:var(--c-muted)}
+.trace-history b{font-size:12px;color:var(--c-800)}
+.trace-history em{font-size:11.5px;color:var(--c-muted)}
+.passport-demo-metrics small{font-size:12px;color:var(--c-muted)}
+.passport-demo-metrics em{font-size:11.5px;color:var(--c-muted)}
+@media(max-width:600px){
+ .demo-table th,.demo-record-header{font-size:11.5px}
+ .demo-table td,.demo-record-row{font-size:12px}
+ .demo-metric-top{font-size:12px}
+ .demo-metric-bottom small{font-size:11.5px}
+ .demo-banner{font-size:12px}
+}

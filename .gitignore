@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.next-dev/
+.next-preview/
+.env*
+!.env.example
+.local-postgres/
+.private-assets/
+backend/dist/
+out/

@@ -1,0 +1,45 @@
+/* Shared enterprise primitives; scoped to ft-* classes. */
+.ft-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid transparent;border-radius:var(--ft-radius-md);font:600 12px var(--ft-font-ui);cursor:pointer;transition:background var(--ft-duration-fast),border-color var(--ft-duration-fast),color var(--ft-duration-fast)}
+.ft-button:focus-visible{outline:var(--ft-focus-outline);outline-offset:2px;box-shadow:var(--ft-focus-ring)}
+.ft-button:disabled{opacity:.55;cursor:not-allowed}
+.ft-button-primary{background:var(--ft-brand-600);color:#fff}
+.ft-button-primary:hover:not(:disabled){background:var(--ft-brand-700)}
+.ft-button-secondary{border-color:var(--ft-border-default);background:var(--ft-bg-surface);color:var(--ft-text-primary)}
+.ft-button-secondary:hover:not(:disabled){background:var(--ft-bg-muted)}
+.ft-button-tertiary{background:transparent;color:var(--ft-brand-700)}
+.ft-button-tertiary:hover:not(:disabled){background:var(--ft-brand-50)}
+.ft-button-danger{background:var(--ft-danger-700);color:#fff}
+.ft-button-danger:hover:not(:disabled){background:var(--c-danger)}
+.ft-button-icon{display:inline-flex}
+.ft-status-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;min-height:23px;padding:2px 8px;border-radius:var(--ft-radius-sm);font-size:11.5px;font-weight:700;line-height:1.3}
+.ft-status-dot{width:6px;height:6px;flex:none;border-radius:50%;background:currentColor}
+.ft-status-neutral{background:var(--ft-status-neutral-bg);color:var(--ft-status-neutral-text)}
+.ft-status-info{background:var(--ft-info-50);color:var(--ft-info-700)}
+.ft-status-success{background:var(--ft-success-50);color:var(--ft-success-700)}
+.ft-status-warning{background:var(--ft-warning-50);color:var(--ft-warning-700)}
+.ft-status-danger{background:var(--ft-danger-50);color:var(--ft-danger-700)}
+.ft-panel{min-width:0;border:1px solid var(--ft-border-default);border-radius:var(--ft-radius-lg);background:var(--ft-bg-surface);box-shadow:var(--ft-shadow-sm)}
+.ft-panel-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:17px 19px;border-bottom:1px solid var(--ft-border-default)}
+.ft-panel-header h2{margin:0;color:var(--ft-text-primary);font-size:14px;font-weight:700;letter-spacing:-.015em}
+.ft-panel-header p{margin:4px 0 0;color:var(--ft-text-secondary);font-size:12px;line-height:1.55}
+.ft-panel-actions{display:flex;align-items:center;gap:8px}
+.ft-panel-body{padding:19px}
+.ft-page-header{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:0 0 24px}
+.ft-page-heading{min-width:0}
+.ft-page-eyebrow{color:var(--ft-brand-700);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.ft-page-header h1{margin:5px 0 6px;color:var(--ft-text-primary);font-family:var(--ft-font-display);font-size:clamp(25px,3vw,32px);font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.ft-page-header p{max-width:720px;margin:0;color:var(--ft-text-secondary);font-size:13px;line-height:1.65}
+.ft-page-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ft-form-field{display:grid;gap:6px;min-width:0}
+.ft-form-field>label{color:var(--ft-text-primary);font-size:12px;font-weight:600}
+.ft-form-field>label span{color:var(--ft-danger-700)}
+.ft-input-wrap{position:relative;display:flex;align-items:center}
+.ft-input-wrap input{width:100%;min-width:0;min-height:42px;padding:9px 11px;border:1px solid var(--ft-border-strong);border-radius:var(--ft-radius-md);background:var(--ft-bg-surface);color:var(--ft-text-primary);font:13px var(--ft-font-ui)}
+.ft-input-wrap input::placeholder{color:var(--ft-text-muted)}
+.ft-input-wrap input:hover{border-color:var(--ft-neutral-500)}
+.ft-input-wrap input:focus-visible{border-color:var(--ft-brand-600);outline:var(--ft-focus-outline);outline-offset:1px;box-shadow:var(--ft-focus-ring)}
+.ft-input-wrap input[aria-invalid=true]{border-color:var(--ft-danger-700)}
+.ft-input-trailing{position:absolute;right:11px;display:flex;color:var(--ft-text-muted)}
+.ft-form-field>small{color:var(--ft-text-muted);font-size:11.5px;line-height:1.5}
+.ft-form-field>small.ft-field-error{color:var(--ft-danger-700)}
+@media(max-width:700px){.ft-page-header{align-items:flex-start;flex-direction:column;gap:14px}.ft-page-actions{width:100%}.ft-page-actions .ft-button{flex:1}.ft-panel-header{flex-direction:column}.ft-panel-body{padding:15px}}

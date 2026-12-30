@@ -1,0 +1,6 @@
+.hover-cell{position:relative;display:grid;min-width:0;padding:6px;isolation:isolate}
+.hover-cell>:last-child{position:relative;z-index:1;min-width:0}
+.hover-cell-highlight{position:absolute;inset:0;z-index:0;border-radius:18px;background:var(--c-200)}
+.tracing{position:relative;max-width:850px}
+.tracing-fill{position:absolute;left:-1px;top:34px;bottom:24px;z-index:1;width:2px;background:var(--c-500);transform-origin:top}
+.industry-directory-grid,.industries-foundation-grid.industries-foundation-grid{gap:4px}

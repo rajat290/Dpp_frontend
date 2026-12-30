@@ -1,0 +1,217 @@
+/*
+ * FibraTrace visual design system
+ * Shared foundation for marketing pages and product surfaces.
+ *
+ * Phase 1 establishes tokens only. Existing page styles remain in control until
+ * each page/component is deliberately migrated in later phases.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Sage slate — https://coolors.co/cad2c5-84a98c-52796f-354f52-2f3e46
+     The five source colours are 200, 400, 500, 700 and 800; the rest are tints and shades. */
+  --c-900:#1f2b30; --c-800:#2f3e46; --c-700:#354f52; --c-600:#45685f; --c-500:#52796f;
+  --c-400:#84a98c; --c-300:#a9bfae; --c-200:#cad2c5; --c-150:#dce1d9; --c-100:#e8ece6;
+  --c-50:#f1f2ee; --c-paper:#f7f6f2;
+  --c-muted:#55666a; --c-subtle:#55666a; --c-faint:#607174;
+  --c-danger:#93433a; --c-danger-bg:#f7ecea; --c-danger-line:#e4ccc7;
+  --c-warn:#7a5c1e; --c-warn-mid:#b49a63; --c-warn-bg:#f5f0e3; --c-warn-line:#e2d7ba;
+
+  --ft-color-brand-50: var(--c-100);
+  --ft-color-brand-100: var(--c-150);
+  --ft-color-brand-200: var(--c-200);
+  --ft-color-brand-300: var(--c-300);
+  --ft-color-brand-400: var(--c-400);
+  --ft-color-brand-500: var(--c-700);
+  --ft-color-brand-600: var(--c-800);
+  --ft-color-brand-700: var(--c-800);
+  --ft-color-brand-800: var(--c-900);
+  --ft-color-brand-900: var(--c-900);
+  --ft-color-accent-50: var(--c-100);
+  --ft-color-accent-100: var(--c-150);
+  --ft-color-accent-200: var(--c-200);
+  --ft-color-accent-300: var(--c-300);
+  --ft-color-accent-400: var(--c-400);
+  --ft-color-accent-500: var(--c-500);
+  --ft-color-accent-600: var(--c-600);
+  --ft-color-accent-700: var(--c-700);
+  --ft-color-neutral-0: #ffffff;
+  --ft-color-neutral-25: var(--c-paper);
+  --ft-color-neutral-50: var(--c-paper);
+  --ft-color-neutral-100: var(--c-50);
+  --ft-color-neutral-200: var(--c-150);
+  --ft-color-neutral-300: var(--c-200);
+  --ft-color-neutral-400: var(--c-faint);
+  --ft-color-neutral-500: var(--c-subtle);
+  --ft-color-neutral-600: var(--c-muted);
+  --ft-color-neutral-700: var(--c-700);
+  --ft-color-neutral-800: var(--c-800);
+  --ft-color-neutral-900: var(--c-900);
+  --ft-color-ink: var(--c-800);
+  --ft-color-text-primary: var(--c-800);
+
+  /* Editorial and operational surfaces. */
+  --ft-color-ink: var(--c-800);
+  --ft-color-text-primary: var(--c-800);
+  --ft-color-text-secondary: var(--c-muted);
+  --ft-color-text-muted: var(--c-subtle);
+  --ft-color-text-inverse: #ffffff;
+  --ft-color-surface: #ffffff;
+  --ft-color-surface-warm: var(--c-paper);
+  --ft-color-surface-cool: var(--c-50);
+  --ft-color-surface-indigo: var(--c-100);
+  --ft-color-surface-dark: var(--c-800);
+  --ft-color-border: var(--c-150);
+  --ft-color-border-strong: var(--c-200);
+
+  /* Semantic states. Pair color with text/icon/labels; never rely on color alone. */
+  --ft-color-success-bg: #e8efe8;
+  --ft-color-success-text: #3a5a40;
+  --ft-color-warning-bg: var(--c-warn-bg);
+  --ft-color-warning-text: var(--c-warn);
+  --ft-color-danger-bg: var(--c-danger-bg);
+  --ft-color-danger-text: var(--c-danger);
+  --ft-color-info-bg: var(--c-100);
+  --ft-color-info-text: var(--c-700);
+
+  /* Typography — Schibsted Grotesk throughout. */
+  --ft-font-display: var(--font-brand), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ft-font-body: var(--font-brand), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ft-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  --ft-text-xs: 0.75rem;       /* 12px: metadata only */
+  --ft-text-sm: 0.875rem;      /* 14px: secondary copy and compact UI */
+  --ft-text-base: 1rem;        /* 16px: default body copy */
+  --ft-text-lg: 1.125rem;      /* 18px: lead/body emphasis */
+  --ft-text-xl: 1.25rem;       /* 20px */
+  --ft-text-2xl: 1.5rem;       /* 24px */
+  --ft-text-3xl: 1.875rem;     /* 30px */
+  --ft-text-4xl: 2.25rem;      /* 36px */
+  --ft-text-5xl: 3rem;         /* 48px */
+  --ft-text-6xl: 3.75rem;      /* 60px */
+
+  --ft-leading-tight: 1.08;
+  --ft-leading-heading: 1.16;
+  --ft-leading-normal: 1.6;
+  --ft-leading-relaxed: 1.75;
+  --ft-tracking-tight: -0.045em;
+  --ft-tracking-normal: 0;
+  --ft-tracking-label: 0.12em;
+
+  /* Spacing — 4px base scale. */
+  --ft-space-0: 0;
+  --ft-space-1: 0.25rem;
+  --ft-space-2: 0.5rem;
+  --ft-space-3: 0.75rem;
+  --ft-space-4: 1rem;
+  --ft-space-5: 1.25rem;
+  --ft-space-6: 1.5rem;
+  --ft-space-8: 2rem;
+  --ft-space-10: 2.5rem;
+  --ft-space-12: 3rem;
+  --ft-space-16: 4rem;
+  --ft-space-20: 5rem;
+  --ft-space-24: 6rem;
+  --ft-section-space: clamp(4rem, 7.5vw, 7rem);
+  --ft-content-gutter: clamp(1.125rem, 4vw, 2.5rem);
+
+  /* Layout. */
+  --ft-content-max: 78rem;
+  --ft-reading-max: 46rem;
+  --ft-copy-max: 43rem;
+  --ft-header-height: 5rem;
+  --ft-control-height: 2.875rem;
+  --ft-control-height-touch: 3rem;
+
+  /* Shape and elevation. */
+  --ft-radius-xs: 0.375rem;
+  --ft-radius-sm: 0.5rem;
+  --ft-radius-md: 0.75rem;
+  --ft-radius-lg: 1rem;
+  --ft-radius-xl: 1.25rem;
+  --ft-radius-2xl: 1.5rem;
+  --ft-radius-pill: 999px;
+  --ft-shadow-card: 0 8px 28px -22px rgb(47 62 70 / 0.24);
+  --ft-shadow-raised: 0 18px 48px -30px rgb(47 62 70 / 0.3);
+  --ft-shadow-overlay: 0 28px 80px rgb(47 62 70 / 0.2);
+  --ft-focus-ring: 0 0 0 3px rgb(82 121 111 / 0.35);
+  --ft-focus-outline: 2px solid var(--ft-color-brand-500);
+
+  /* Photography treatments — apply to real, relevant imagery only. */
+  --ft-image-overlay-dark: linear-gradient(180deg, rgb(47 62 70 / 0) 35%, rgb(47 62 70 / 0.62) 100%);
+  --ft-image-overlay-brand: linear-gradient(135deg, rgb(53 79 82 / 0.16), rgb(47 62 70 / 0.42));
+  --ft-image-surface: var(--c-100);
+  --ft-image-radius: var(--ft-radius-lg);
+
+  /* Motion and layering. */
+  --ft-duration-fast: 120ms;
+  --ft-duration-normal: 180ms;
+  --ft-duration-slow: 260ms;
+  --ft-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ft-z-sticky: 10;
+  --ft-z-header: 20;
+  --ft-z-dropdown: 30;
+  --ft-z-overlay: 40;
+  --ft-z-dialog: 50;
+  --ft-z-toast: 60;
+
+  /* Backward-compatible names from the original enterprise token draft. */
+  --ft-brand-50: var(--ft-color-brand-50);
+  --ft-brand-100: var(--ft-color-brand-100);
+  --ft-brand-200: var(--ft-color-brand-200);
+  --ft-brand-300: var(--ft-color-brand-300);
+  --ft-brand-400: var(--ft-color-brand-400);
+  --ft-brand-500: var(--ft-color-brand-500);
+  --ft-brand-600: var(--ft-color-brand-600);
+  --ft-brand-700: var(--ft-color-brand-700);
+  --ft-brand-800: var(--ft-color-brand-800);
+  --ft-brand-900: var(--ft-color-brand-900);
+  --ft-neutral-0: var(--ft-color-neutral-0);
+  --ft-neutral-25: var(--ft-color-neutral-25);
+  --ft-neutral-50: var(--ft-color-neutral-50);
+  --ft-neutral-100: var(--ft-color-neutral-100);
+  --ft-neutral-200: var(--ft-color-neutral-200);
+  --ft-neutral-300: var(--ft-color-neutral-300);
+  --ft-neutral-400: var(--ft-color-neutral-400);
+  --ft-neutral-500: var(--ft-color-neutral-500);
+  --ft-neutral-600: var(--ft-color-neutral-600);
+  --ft-neutral-700: var(--ft-color-neutral-700);
+  --ft-neutral-800: var(--ft-color-neutral-800);
+  --ft-neutral-900: var(--ft-color-neutral-900);
+
+  /* Legacy semantic aliases retained for future controlled migration. */
+  --ft-bg-canvas: var(--ft-color-surface-cool);
+  --ft-bg-surface: var(--ft-color-surface);
+  --ft-bg-subtle: var(--ft-color-neutral-25);
+  --ft-bg-muted: var(--ft-color-neutral-100);
+  --ft-text-primary: var(--ft-color-text-primary);
+  --ft-text-secondary: var(--ft-color-text-secondary);
+  --ft-text-muted: var(--ft-color-text-muted);
+  --ft-border-default: var(--ft-color-border);
+  --ft-border-strong: var(--ft-color-border-strong);
+  --ft-success-50: var(--ft-color-success-bg);
+  --ft-success-700: var(--ft-color-success-text);
+  --ft-warning-50: var(--ft-color-warning-bg);
+  --ft-warning-700: var(--ft-color-warning-text);
+  --ft-danger-50: var(--ft-color-danger-bg);
+  --ft-danger-700: var(--ft-color-danger-text);
+  --ft-info-50: var(--ft-color-info-bg);
+  --ft-info-700: var(--ft-color-info-text);
+  --ft-status-neutral-bg: var(--ft-color-neutral-100);
+  --ft-status-neutral-text: var(--ft-color-neutral-700);
+
+  --ft-font-ui: var(--ft-font-body);
+  --ft-text-md: var(--ft-text-sm);
+  --ft-table-row-min-height: 3.5rem;
+  --ft-sidebar-width: 16rem;
+  --ft-sidebar-collapsed-width: 4.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ft-duration-fast: 0ms;
+    --ft-duration-normal: 0ms;
+    --ft-duration-slow: 0ms;
+  }
+}

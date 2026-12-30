@@ -1,0 +1,12 @@
+/* Product-surface colour rules. Public pages are styled in site.css. */
+
+/* ───────── Product workspace sidebars ───────── */
+:root body :is(.ft-sidebar,.demo-sidebar,.portal-sidebar,.supplier-sidebar,.admin-sidebar){background:var(--c-800)!important;border-color:var(--c-700)!important}
+:root body :is(.ft-sidebar,.demo-sidebar,.portal-sidebar,.supplier-sidebar,.admin-sidebar) :is(a,button,span,b,strong,small,p,div,svg,label){color:var(--c-200)!important;border-color:var(--c-700)!important}
+:root body :is(.ft-sidebar,.demo-sidebar,.portal-sidebar,.supplier-sidebar,.admin-sidebar) :is(div,button,select){background-color:transparent!important}
+:root body :is(.ft-sidebar,.demo-sidebar,.portal-sidebar,.supplier-sidebar,.admin-sidebar) :is(a,button):is(:hover,.active,.is-active,[aria-current=page]){background:var(--c-500)!important;color:#fff!important}
+:root body :is(.ft-sidebar,.demo-sidebar,.portal-sidebar,.supplier-sidebar,.admin-sidebar) :is(a,button):is(:hover,.active,.is-active,[aria-current=page]) *{color:#fff!important}
+
+:root body :is(.demo-top-left b,.demo-footer span,.demo-footer b,.demo-product-open span,.read-divider){color:var(--c-subtle)!important}
+:root body :is(.demo-footer,.demo-footer div,.passport-identifier-card small,.passport-identifier-card span,.passport-footer span,.demo-network-node small){color:var(--c-700)!important}
+@media(min-width:900px){:root body .ft-sidebar{overflow-y:auto}}

@@ -1,0 +1,2 @@
+import {SecuritySettings} from '@/components/auth/SecuritySettings';
+export default function SecurityPage(){return <div><div style={{marginBottom:24}}><span style={{fontSize:11,fontWeight:700,letterSpacing:'.1em',color:'var(--c-faint)'}}>ACCOUNT</span><h1 style={{fontSize:28,margin:'8px 0'}}>Security</h1><p style={{color:'var(--c-subtle)',fontSize:14}}>Manage your password and signed-in devices.</p></div><SecuritySettings/></div>;}
